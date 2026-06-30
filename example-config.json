@@ -1,0 +1,7 @@
+{
+  "fields": ["name", "skills", "confidence"],
+  "mappings": {
+    "primaryEmail": "emails[0]",
+    "primaryPhone": "phones[0]"
+  }
+}

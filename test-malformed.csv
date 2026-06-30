@@ -1,0 +1,5 @@
+Name,Email,Phone,Company
+"John Doe",john@test.com,1234567890,TestCorp
+"Missing Email",,9999999999,NoEmail Inc
+"Bad Record with extra fields",test@test.com,5555555555,Extra,Field,Data
+,noemail@test.com,1111111111,NoName Corp

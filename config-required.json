@@ -1,0 +1,26 @@
+{
+  "fields": [
+    {
+      "path": "email",
+      "from": "emails[0]",
+      "type": "string",
+      "required": true
+    },
+    {
+      "path": "name",
+      "from": "full_name",
+      "type": "string",
+      "required": true
+    },
+    {
+      "path": "phone",
+      "from": "phones[0]",
+      "type": "string",
+      "normalize": "E164",
+      "required": true
+    }
+  ],
+  "include_confidence": false,
+  "include_provenance": false,
+  "on_missing": "error"
+}
